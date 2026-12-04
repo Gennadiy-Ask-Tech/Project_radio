@@ -4,7 +4,7 @@
 
 ## 🚀 Демонстрация
 
-Посмотреть работающий сайт вживую можно по ссылке: [Сайт Radio Udemy](https://gennadiy-ask-tech.github.io/Project_radio/)
+Посмотреть работающий сайт вживую можно по ссылке: [Сайт Radio Udemy](https://gennadiy-devtech.github.io/Project_radio/)
 
 ## 🛠 Используемые технологии
 
@@ -23,4 +23,4 @@
 
 ## ✍️ Автор
 
-- **Gennadiy Denisenko (Gennadiy-Ask-Tech)** — Десктопная верстка.
+- **Gennadiy Denisenko (Gennadiy-DevTech)** — Десктопная верстка.
